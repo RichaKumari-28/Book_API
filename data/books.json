@@ -1,0 +1,22 @@
+[
+  {
+    "id": "b2080412-3fb3-4618-a8b9-76d7c44d9eca",
+    "title": "My First API Book",
+    "author": "Richa Kumari"
+  },
+  {
+    "id": "4a8ba10c-b4b9-4b5f-807a-78617dc94870",
+    "title": "My First API Book",
+    "author": "Richa Kumari"
+  },
+  {
+    "id": "1835ff2b-7b33-4a87-90db-a65ad6ca5e7d",
+    "title": "Updated Test Book",
+    "author": "Updated Test Author"
+  },
+  {
+    "id": "c65ed726-b48f-432a-a6f6-f7f726dc9678",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho"
+  }
+]
